@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2918D3A22F5CB53B005B8B01 /* ImageStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2918D3A12F5CB53B005B8B01 /* ImageStorage.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2918D3852F5C916E005B8B01 /* Retro Game Creator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Retro Game Creator.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2918D3A12F5CB53B005B8B01 /* ImageStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageStorage.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +39,7 @@
 			children = (
 				2918D3872F5C916E005B8B01 /* Retro Game Creator */,
 				2918D3862F5C916E005B8B01 /* Products */,
+				2918D3A12F5CB53B005B8B01 /* ImageStorage.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +125,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2918D3A22F5CB53B005B8B01 /* ImageStorage.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
